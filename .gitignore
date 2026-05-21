@@ -1,0 +1,5 @@
+*.o
+*.a
+calculator
+calc_v2
+calc_v3
