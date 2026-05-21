@@ -5,3 +5,8 @@ float chia(float a, float b) {
 if (b == 0) { return 0; }
 return a / b;
 }
+double luy_thua (double co_so, int so_mu) {
+double kq = 1.0;
+for (int i = 0; i < so_mu; i++) kq *= co_so;
+return kq;
+}
