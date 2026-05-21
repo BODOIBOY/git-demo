@@ -10,3 +10,5 @@ double kq = 1.0;
 for (int i = 0; i < so_mu; i++) kq *= co_so;
 return kq;
 }
+int la_chan(int n) { return n % 2 == 0; }
+int la_le(int n) { return n % 2 != 0; }
